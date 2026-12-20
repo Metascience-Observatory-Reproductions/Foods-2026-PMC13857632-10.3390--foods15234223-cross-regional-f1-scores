@@ -1,0 +1,18 @@
+axis,position_pt,label
+y,97.8882,90
+y,122.2388,85
+y,146.5896,80
+y,170.9402,75
+y,195.2909,70
+y,219.6416,65
+y,243.9923,60
+x,210.3077,LBP+SVM
+x,246.2657,ResNet-50
+x,282.2238,EfficientNet-B0
+x,318.1819,ViT-B/16
+x,354.1400,BiLSTM
+x,390.0980,Temporal Transformer
+x,426.0561,Concat+MLP
+x,462.0142,Cross-Attention Fusion
+x,497.9722,DANN-based Multimodal
+x,533.9303,Proposed Method
